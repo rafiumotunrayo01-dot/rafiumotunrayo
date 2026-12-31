@@ -1,0 +1,50 @@
+/**
+ * THEME CONFIGURATION — Tailwind v4
+ * Colour tokens point at CSS variables defined in custom.css so the
+ * light / dark toggle can swap them at runtime.
+ */
+@theme {
+	--font-sans: 'Inter', system-ui, sans-serif;
+	--font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+
+	--color-background: var(--c-bg);
+	--color-foreground: var(--c-fg);
+	--color-card: var(--c-card);
+	--color-surface: var(--c-surface);
+	--color-muted: var(--c-muted);
+	--color-muted-foreground: var(--c-muted-fg);
+	--color-border: var(--c-border);
+	--color-input: var(--c-border);
+	--color-ring: var(--c-primary);
+
+	--color-primary: var(--c-primary);
+	--color-primary-foreground: var(--c-primary-fg);
+	--color-primary-strong: var(--c-primary-strong);
+
+	--color-secondary: var(--c-secondary);
+	--color-secondary-foreground: #f5f5f5;
+
+	--color-lavender: var(--c-lavender);
+	--color-coral: var(--c-coral);
+	--color-mint: var(--c-mint);
+	--color-amber: var(--c-amber);
+	--color-blue: var(--c-blue);
+	--color-purple: var(--c-purple);
+	--color-pink: var(--c-pink);
+
+	--color-ink: var(--c-ink);
+	--color-ink-foreground: var(--c-ink-fg);
+	--color-ink-muted: var(--c-ink-muted);
+
+	--color-destructive: #f72575;
+	--color-destructive-foreground: #ffffff;
+
+	--radius-sm: 0.75rem;
+	--radius-md: 0.875rem;
+	--radius-lg: 1rem;
+	--radius-xl: 1.25rem;
+	--radius-2xl: 1.25rem;
+
+	--shadow-soft: 0 1px 2px #08090b0d, 0 8px 24px -12px #08090b33;
+	--shadow-lift: 0 2px 4px #08090b1a, 0 24px 48px -24px #ffd4004d;
+}
